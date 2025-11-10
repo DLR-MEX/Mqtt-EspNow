@@ -58,9 +58,12 @@ Este proyecto implementa una comunicación inalámbrica entre dos módulos ESP32
   - [Arduino IDE](https://www.arduino.cc/en/software)
   - Placas ESP32 instaladas en el Arduino IDE.
   - Librerías:
-    - `WiFi.h`
-    - `AsyncMqttClient.h`
-    - `ArduinoJson.h`
+    - [`AsyncTCP`](https://github.com/ESP32Async/AsyncTCP)  
+      versión recomendada `3.4.8`, necesaria para la libreria MQTT asíncrona.
+    - [`AsyncMqttClient`](https://github.com/marvinroger/async-mqtt-client/tree/develop)  
+      Versión recomendada: `3.1.1`, para conexión MQTT asíncrona.
+    - [`ArduinoJson.h`](https://arduinojson.org/?utm_source=meta&utm_medium=library.properties)  
+      Versión recomendada: `7.4.1`, para estructurar payload en json.
 
 ### Configuración
 
